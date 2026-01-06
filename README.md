@@ -1,12 +1,10 @@
 # Bingham Movies - ASP.NET Core MVC Application
 
-**Student:** Kendahl Bingham  
-**Course:** CSE 325 - .NET Software Development  
-**Assignment:** Week 02 - ASP.NET Core UI: MVC
+**Developer:** Kendahl Bingham
 
 ## Description
 
-A movie management web application built with ASP.NET Core MVC that allows users to create, read, update, and delete movie records. Features include genre filtering, title search, and year-based filtering.
+A full-featured movie management web application built with ASP.NET Core MVC that allows users to create, read, update, and delete movie records. Features include advanced filtering by genre, title search, and year-based filtering.
 
 ## Features
 
@@ -55,6 +53,15 @@ The application uses SQLite with Entity Framework Core. The database is automati
 - The Dark Knight (2008) - Action
 - Inception (2010) - SciFi
 
+## Technical Implementation
+
+- Built with modern C# and .NET 8.0 best practices
+- Entity Framework Core for data persistence
+- Responsive UI with Bootstrap 5
+- LINQ queries for efficient data filtering
+- Data validation with annotations
+- Clean MVC architecture
+
 ## License
 
-This project was created for educational purposes as part of the CSE 325 course at BYU-Idaho.
+MIT License - Free to use and modify.

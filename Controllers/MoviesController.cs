@@ -43,7 +43,7 @@ namespace MvcMovie.Controllers
 
             if (releaseYear.HasValue)
             {
-                movies = movies.Where(x => x.ReleaseDate.Year == releaseYear.Value);
+                movies = movies.Where(x => x.ReleaseDate.Year >= releaseYear.Value);
             }
 
             var movieGenreVM = new MovieGenreViewModel
